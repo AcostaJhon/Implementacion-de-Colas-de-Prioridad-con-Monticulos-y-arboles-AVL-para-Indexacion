@@ -1,5 +1,8 @@
 # Gestor de Tareas con Montículo Binario y Árbol AVL
 
+Jhon Esteban Acosta 2518388
+Jonathan David Borrero Viveros  2520360
+
 Aplicación de gestión de tareas en Python que combina dos estructuras de datos implementadas desde cero:
 
 - **Montículo binario máximo (`MonticuloMax`)**: mantiene las tareas ordenadas según su prioridad (`Alta`, `Media`, `Baja`) para acceder y extraer rápidamente la tarea más urgente.
